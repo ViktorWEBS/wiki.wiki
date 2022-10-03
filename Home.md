@@ -1,4 +1,6 @@
-Welcome to the wiki wiki!
+>Вивчаємо wiki розмітку!
+
+* Перейдіть в Sidebar меню і виберіть wiki, якою ви користуєтеся.
 
 
 
