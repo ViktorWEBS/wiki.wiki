@@ -10,6 +10,7 @@
 * \### - Заголовок h3 (три решітки з пробілом)
 
 # Span Elements
+_Рядкові елементи, тобто елементи в рядку_
 ## Links
 _Markdown has two types of links: **inline** and **reference**_
 ### inline link
