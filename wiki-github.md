@@ -8,8 +8,13 @@
 * \## - Заголовок h2
 * \### - Заголовок h3
 
-# Links
-* **[[**my internal link**|**internal-ref**]]**
-* **[[**Моя назва внутрішного лінку**|**Внутрішня силка**]]** наприклад: **[[**Моя назва**|**wiki github**]]**
+# Span Elements
+## Links
+_Markdown has two types of links: **inline** and **reference**_
+### inline link
+* `[GitHub](https://github.com/)`
+### reference link
+* `[[my internal link|internal-ref]]`
+* `[[Моя назва внутрішного лінку|Внутрішня силка]]` наприклад: `[[Моя назва|wiki github]]`
 Або просто назва сторінки, і назва сторінки буде внутрішнім лінком
-* **[[**wiki github**]]**
+* `[[wiki github]]`
