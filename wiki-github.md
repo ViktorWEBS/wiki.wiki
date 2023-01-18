@@ -17,6 +17,6 @@ _Markdown has two types of links: **inline** and **reference**_
 * `https://ffmpeg.org/` https://ffmpeg.org/
 * `[GitHub](https://github.com/)` [GitHub](https://github.com/)
 ### reference link
-* `[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Внутрішня силка]]` наприклад: `[[Моя назва|wiki github]]` [[Моя назва|wiki github]]<br>
-Або просто назва сторінки, і назва сторінки буде внутрішнім лінком
+* `[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Внутрішня силка]]`<br>наприклад: `[[Моя назва|wiki github]]` [[Моя назва|wiki github]]<br>
+Або просто назва сторінки, і назва сторінки буде внутрішнім лінком:
 * `[[wiki github]]` [[wiki github]]
