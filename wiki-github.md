@@ -14,7 +14,8 @@ _Рядкові елементи, тобто елементи в рядку_
 ## Links
 _Markdown has two types of links: **inline** and **reference**_
 ### inline link
-* `[GitHub](https://github.com/)`
+* `https://ffmpeg.org/` https://ffmpeg.org/
+* `[GitHub](https://github.com/)` [GitHub](https://github.com/)
 ### reference link
 * `[[my internal link|internal-ref]]`
 * `[[Моя назва внутрішного лінку|Внутрішня силка]]` наприклад: `[[Моя назва|wiki github]]`
