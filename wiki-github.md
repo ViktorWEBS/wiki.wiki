@@ -18,6 +18,6 @@ _Markdown has two types of links: **inline** and **reference**_
 * `[GitHub](https://github.com/)` [GitHub](https://github.com/)
 ### reference link
 > Внутрішня силка діє лише в одному репозиторії і лише для wiki сторінок, на головній сторінці треба писати повний адрес сторінки.
-* `[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Назва сторінки]]`<br>Приклад: `[[Моя назва|wiki github]]` [[Моя назва|wiki github]]<br>
+* `[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Ім'я wiki сторінки (internal-ref)]]`<br>Приклад: `[[Моя назва|wiki github]]` [[Моя назва|wiki github]]<br>
 Або просто назва сторінки, і назва сторінки буде внутрішнім лінком:
 * `[[wiki github]]` [[wiki github]]
