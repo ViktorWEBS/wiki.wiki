@@ -17,7 +17,7 @@ _Markdown has two types of links: **inline** and **reference**_
 * `https://ffmpeg.org/` https://ffmpeg.org/
 * `[GitHub](https://github.com/)` [GitHub](https://github.com/)
 ### reference link
-> Внутрішня силка діє лише в одному репозиторії і лише для wiki сторінок, а на головній сторінці в md файлі треба писати повний адрес сторінки **[[Github ffmpeg]](https://github.com/ViktorWEBS/wiki/wiki/wiki-github/)**.
+> Внутрішня силка діє лише в одному репозиторії і лише для wiki сторінок, а на головній сторінці в md файлі треба писати повний адрес сторінки **`[Github ffmpeg](https://github.com/ViktorWEBS/wiki/wiki/wiki-github/)`**.
 * `[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Ім'я wiki сторінки (Title)]]`<br>Приклад: `[[Моя назва|wiki github]]` [[Моя назва|wiki github]]<br>
 Або просто назва сторінки, і назва сторінки буде внутрішнім лінком:
 * `[[wiki github]]` [[wiki github]]
