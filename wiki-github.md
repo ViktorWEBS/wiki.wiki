@@ -3,12 +3,14 @@
 * \*\* **текст** \*\* - **жирний текст (Bold)**
 * **\_ текст \_** - _курсивний текст (italics)_
 * **\` текст\`** - `Code текст`
+* \```текст``` - Code block
 * **<**br**>** - перехід на новий рядок
 * **\\** - екранування символу (Приклад:<code>_c:\ffmpeg\\_</code> пишемо курсивом **_**c**:**\\**ffmpeg\\**\\_ ставимо в кінці два \ щоб він екранував \ а не _ )
 * \# - Заголовок h1 (решітка з пробілом)
 * \## - Заголовок h2 (дві решітки з пробілом)
 * \### - Заголовок h3 (три решітки з пробілом)
 * \<!-- --> Comments <!-- This content will not appear in the rendered Markdown -->
+
 
 # Span Elements
 _Рядкові елементи, тобто елементи в рядку_
@@ -52,4 +54,8 @@ You can add an image or a code block, too.
 function test() {
   console.log("notice the blank line before this function?");
 }
+```
+
+```ruby
+   puts "Hello World"
 ```
