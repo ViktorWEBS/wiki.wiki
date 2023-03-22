@@ -68,6 +68,8 @@ _Markdown has two types of links: **inline** and **reference**_
 * `[[wiki github]]` [[wiki github]]
 
 # Collapsed section
+Робиться за допомогою тегів `<details><summary></summary><details>`
+
 <details>
 
 <summary>Tips for collapsed sections</summary>
