@@ -16,6 +16,9 @@
 >Можна не екранувати, а огорнути в тег `<p></p>`
 <p>---</p>
 
+<details>
+<summary><b>List</b></summary>
+
 # List
 ## Unordered list
 
@@ -48,6 +51,9 @@
 <li>ok</li>
 </ol>
 
+</details>
+<details>
+<summary><b>blockquote</b></summary>
 
 # blockquote (блочна цитата)
 ### 1. за допомогою `>`
@@ -55,12 +61,16 @@
 
 ### 2. за допомогою тега `<blockquote></blockquote>`
 <blockquote>Блочна цитата</blockquote>
+</details>
+<details>
+<summary><b>Цитата курсивом, тег `em` або `_текст_`</b></summary>
 
 # Цитата курсивом
 **за допомогою тегу `<em></em>` або `_цитата_`**
 | \<em>bar bar текст\</em> | <em>bar bar текст</em>|
 | --- | ---|
 
+</details>
 
 # Span Elements
 _Рядкові елементи, тобто елементи в рядку_
