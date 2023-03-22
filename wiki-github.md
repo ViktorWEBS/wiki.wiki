@@ -34,6 +34,13 @@
 <li>bar</li>
 </ol>
 
+### `<ol start="3">`
+<ol start="3">
+<li>ok</li>
+<li>ok</li>
+<li>ok</li>
+</ol>
+
 
 # blockquote (блочна цитата)
 ### 1. за допомогою `>`
