@@ -57,7 +57,11 @@
 
 # blockquote (блочна цитата)
 ### 1. за допомогою `>`
+<table><tr><td>> Текст</td><td>
+
 > Блочна цитата
+
+</td></tr></table>
 
 ### 2. за допомогою тега `<blockquote></blockquote>`
 <blockquote>Блочна цитата</blockquote>
