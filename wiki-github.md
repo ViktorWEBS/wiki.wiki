@@ -104,11 +104,11 @@ Strikethrough | ~~text~~
 <tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
 </table>
 
-### `<table><thead><tr></tr></thead><tr></tr><tr></tr></table>`
-
+### `<table><thead><tr><th></th></tr></thead><tr><td></td></tr><tr><th></th></tr></table>`
+<p><thead> працює лише з тего <th>, якщо добавити <td> то не буде результату</p>
 <table><thead>
-<tr><td>hi</td><td>друга комірка</td></tr>
-<tr><td>hi</td><td>друга комірка в другому рядку</td></tr>
+<tr><th>hi</th><th>друга комірка</th></tr>
+<tr><th>hi</th><th>друга комірка в другому рядку</th></tr>
 </thead>
 <tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
 <tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
