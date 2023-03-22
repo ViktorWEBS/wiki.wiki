@@ -37,7 +37,7 @@
 > Блочна цитата
 
 ### 2. за допомогою тега `<blockquote></blockquote>`
-<blockquote>Блочнка цитата</blockquote>
+<blockquote>Блочна цитата</blockquote>
 
 
 
