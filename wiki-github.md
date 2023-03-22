@@ -45,3 +45,10 @@ You can add an image or a code block, too.
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
+
+#  highlighting code blocks
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
