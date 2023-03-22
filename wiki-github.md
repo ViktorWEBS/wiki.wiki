@@ -66,6 +66,9 @@
 ### 2. за допомогою тега `<blockquote></blockquote>`
 <blockquote>Блочна цитата</blockquote>
 </details>
+
+# Span Elements
+
 <details>
 <summary><b>Цитата курсивом, тег `em` або `_текст_`</b></summary>
 
@@ -73,11 +76,12 @@
 **за допомогою тегу `<em></em>` або `_цитата_`**
 | \<em>bar bar текст\</em> | <em>bar bar текст</em>|
 | --- | ---|
+|\_текст\_|_Рядкові елементи, тобто елементи в рядку_|
 
 </details>
 
-# Span Elements
-_Рядкові елементи, тобто елементи в рядку_
+
+
 ## Links
 _Markdown has two types of links: **inline** and **reference**_
 ### inline link
