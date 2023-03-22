@@ -32,6 +32,12 @@
 </ol>
 
 
+#blockquote (блочна цитата)
+### 1. за допомогою `>`
+> Блочна цитата
+
+### 2. за допомогою тега `<blockquote></blockquote>`
+<blockquote>Блочнка цитата</blockquote>
 
 
 
