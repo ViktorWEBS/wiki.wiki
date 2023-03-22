@@ -78,15 +78,25 @@ You can add an image or a code block, too.
 </details>
 
 # Creating a table
+### 1. За допомогою `| -- | -- |`
 
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-
+<b>Скорочена версія `-- | --`</b>
 Strikethrough | ~~text~~
 -- | --
+
+### 2. За допомогою тегів `<table><tr><td></td><th></th></tr></table>`
+<table>
+<tr><td>hi</td><td>друга комірка</td></tr>
+<tr><td>hi</td><td>друга комірка в другому рядку</td></tr>
+<tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
+<tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
+</table>
+<p>okay.</p>
 
 #  highlighting code blocks
 ```javascript
