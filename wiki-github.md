@@ -2,6 +2,7 @@
 
 * \*\* **текст** \*\* - **жирний текст (Bold)**
 * **\_ текст \_** - _курсивний текст (italics)_
+* \~~**text**~~ ** ~~перечёркнутый текст~~ 
 * **\` текст\`** - `Code текст`
 * \```текст``` - Code block
 * **<**br**>** - перехід на новий рядок
@@ -49,6 +50,10 @@ You can add an image or a code block, too.
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
+
+Strikethrough | ~~text~~
+-- | --
+
 #  highlighting code blocks
 ```javascript
 function test() {
@@ -59,3 +64,8 @@ function test() {
 ```ruby
    puts "Hello World"
 ```
+
+
+Strikethrough | ~~text~~
+-- | --
+
