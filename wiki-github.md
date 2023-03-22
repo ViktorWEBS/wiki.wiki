@@ -21,3 +21,20 @@ _Markdown has two types of links: **inline** and **reference**_
 * `[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Ім'я wiki сторінки (Title)]]`<br>Приклад: `[[Моя назва|wiki github]]` [[Моя назва|wiki github]]<br>
 Або просто назва сторінки, і назва сторінки буде внутрішнім лінком:
 * `[[wiki github]]` [[wiki github]]
+
+# Collapsed section
+<details>
+
+<summary>Tips for collapsed sections</summary>
+
+### You can add a header
+
+You can add text within a collapsed section. 
+
+You can add an image or a code block, too.
+
+```ruby
+   puts "Hello World"
+```
+
+</details>
