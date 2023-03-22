@@ -105,7 +105,7 @@ Strikethrough | ~~text~~
 </table>
 
 ### `<table><thead><tr><th></th></tr></thead><tr><td></td></tr><tr><th></th></tr></table>`
-<p><thead> працює лише з тего <th>, якщо добавити <td> то не буде результату</p>
+<p>`<thead>` працює лише з тегом `<th>`, якщо добавити <td> то не буде результату</p>
 <table><thead>
 <tr><th>hi</th><th>друга комірка</th></tr>
 <tr><th>hi</th><th>друга комірка в другому рядку</th></tr>
