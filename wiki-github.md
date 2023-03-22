@@ -103,7 +103,17 @@ Strikethrough | ~~text~~
 <tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
 <tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
 </table>
-<p>okay.</p>
+
+### `<table><thead><tr></tr></thead><tr></tr><tr></tr></table>`
+
+<table><thead>
+<tr><td>hi</td><td>друга комірка</td></tr>
+<tr><td>hi</td><td>друга комірка в другому рядку</td></tr>
+</thead>
+<tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
+<tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
+</table>
+
 
 #  highlighting code blocks
 ```javascript
