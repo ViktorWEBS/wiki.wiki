@@ -19,8 +19,17 @@
 * List
 
 ## Ordered list
+### 1. Ставлячи цифру, крапку і пробіл
 1. fee
 2. fie
+
+### 2. за допомогою тегів `<ol><li></li></ol>`
+<ol>
+<li>foo</li>
+<li>bar</li>
+<li>bar</li>
+<li>bar</li>
+</ol>
 
 
 
