@@ -35,15 +35,16 @@
 </ol>
 
 
-#blockquote (блочна цитата)
+# blockquote (блочна цитата)
 ### 1. за допомогою `>`
 > Блочна цитата
 
 ### 2. за допомогою тега `<blockquote></blockquote>`
 <blockquote>Блочна цитата</blockquote>
 
-
-
+# Цитата курсивом за допомогою тегу `<em></em>`
+| \<em>bar bar текст\</em> | <em>bar bar текст</em>|
+| --- | ---|
 
 
 # Span Elements
