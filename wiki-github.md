@@ -12,6 +12,9 @@
 * \### - Заголовок h3 (три решітки з пробілом)
 * \<!-- --> Comments <!-- This content will not appear in the rendered Markdown -->
 
+>Можна не екранувати, а огорнути в тег `<p></p>`
+<p>---</p>
+
 # List
 ## Unordered list
 \* List<br>\* List
