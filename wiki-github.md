@@ -38,3 +38,10 @@ You can add an image or a code block, too.
 ```
 
 </details>
+
+# Creating a table
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
