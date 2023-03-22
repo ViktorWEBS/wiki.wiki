@@ -18,9 +18,15 @@
 
 # List
 ## Unordered list
-\* List<br>\* List
+
+<table>
+<tr><td>* List<br>* List</td><td>
+
 * List
 * List
+
+</td></tr>
+</table>
 
 ## Ordered list
 ### 1. Ставлячи цифру, крапку і пробіл
