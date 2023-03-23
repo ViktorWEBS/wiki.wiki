@@ -1,3 +1,5 @@
+**[HOME](https://github.com/ViktorWEBS/wiki/wiki)**
+
 # Редагування:
 
 * \*\* **текст** \*\* - **жирний текст (Bold)**
