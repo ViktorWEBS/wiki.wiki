@@ -120,11 +120,12 @@
 ### title
 <table>
 <tr><td>
-<blockquote><pre>
+
+```
 [лінк з title]: https://github.com
 "title"
 [лінк з title]
-</pre></blockquote>
+```
 </td>
 <td>
 
@@ -139,6 +140,7 @@
 > reference link - це Title wiki сторінки (ім'я wiki сторінки) - діє лише в одному репозиторії і лише у wiki сторінках, а на головній сторінці в _md файлі_ треба писати повний адрес сторінки **`[Github ffmpeg](https://github.com/ViktorWEBS/wiki/wiki/wiki-github/)`**.
 
 `[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Ім'я wiki сторінки (Title)]]`
+
 **Приклад**
 Код | Результат
 | -- | -- |
