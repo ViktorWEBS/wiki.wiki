@@ -79,11 +79,11 @@
 |\_текст\_|_Рядкові елементи, тобто елементи в рядку_|
 
 </details>
+<details>
+<summary><b>Links</b></summary>
+<br>
 
-
-
-## Links
-_Markdown has two types of links: **inline** and **reference**_
+> _Markdown has two types of links: **inline** and **reference**_
 ### inline link
 * `https://ffmpeg.org/` https://ffmpeg.org/
 * `[GitHub](https://github.com/)` [GitHub](https://github.com/)
@@ -93,8 +93,12 @@ _Markdown has two types of links: **inline** and **reference**_
 Або просто назва сторінки, і назва сторінки буде внутрішнім лінком:
 * `[[wiki github]]` [[wiki github]]
 
-# Collapsed section
-Робиться за допомогою тегів `<details><summary></summary><details>`
+</details>
+<details>
+<summary><b>Collapsed section</b></summary>
+<br>
+
+>Робиться за допомогою тегів `<details><summary></summary><details>`
 
 <details>
 
@@ -111,8 +115,12 @@ You can add an image or a code block, too.
 ```
 
 </details>
+</details>
 
-# Creating a table
+<details><summary><b>Table</b></summary>
+<br>
+<b>Creating a table</b>
+
 ### 1. За допомогою `| -- | -- |`
 
 | First Header  | Second Header |
@@ -120,7 +128,7 @@ You can add an image or a code block, too.
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-<b>Скорочена версія `-- | --`</b>
+### Скорочена версія `-- | --`
 Strikethrough | ~~text~~
 -- | --
 
@@ -133,7 +141,7 @@ Strikethrough | ~~text~~
 </table>
 
 ### `<table><thead><tr><th></th></tr></thead><tr><td></td></tr><tr><th></th></tr></table>`
-`<thead>` працює лише з тегом `<th>`
+> `<thead>` працює лише з тегом `<th>`
 <table><thead>
 <tr><th>hi</th><th>друга комірка</th></tr>
 <tr><th>hi</th><th>друга комірка в другому рядку</th></tr>
@@ -142,6 +150,7 @@ Strikethrough | ~~text~~
 <tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
 </table>
 
+</details>
 
 #  highlighting code blocks
 ```javascript
