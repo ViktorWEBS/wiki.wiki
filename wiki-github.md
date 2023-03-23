@@ -110,6 +110,14 @@
 `<a href="https://github.com/">лінк</a>` | <a href="https://github.com/">лінк</a>
 `<a href="https://..."><img src="https://...svg" width="50px" title="титр"></a>`| <a href="https://github.com" title="титр"><img src="https://myoctocat.com/assets/images/base-octocat.svg" width="50px"></a>
 
+### fragment
+
+| Код | Приклад | |
+| -- | -- | -- |
+| `[link](#fragment)` | `[link](#Span%20Elements)` | [link](#Span%20Elements) |
+| `[link](http://example.com#fragment)` | | [link](http://example.com#fragment) |
+
+### title
 <table>
 <tr><td>
 <blockquote><pre>
@@ -324,6 +332,16 @@ function test() {
 - [ ] bim
 
 ## Backslash escapes
-<code>\!\"\#\$\%\&\'\(\)\*\+\,\-\.\/\:\;\<\=\>\?\@\[\\\]\^\_\`\{\|\}\~ </code>
+<code> \!\"\#\$\%\&\'\(\)\*\+\,\-\.\/\:\;\<\=\>\?\@\[\\\]\^\_\`\{\|\}\~ </code>
  
-<code>!&quot;#$%&amp;'()*+,-./:;&lt;=&gt;?@[\]^_`{|}~</code>
+<code> !&quot;#$%&amp;'()*+,-./:;&lt;=&gt;?@[\]^_`{|}~ </code>
+
+***abc
+  _abc
+**"abc"
+ _"abc"
+
+ abc***
+ abc_
+"abc"**
+"abc"_
