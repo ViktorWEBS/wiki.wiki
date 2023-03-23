@@ -114,7 +114,7 @@
 
 | Код | Приклад | |
 | -- | -- | -- |
-| `[link](#fragment)` | `[link](#Span%20Elements)` | [link](#Span%20Elements) |
+| `[link](#fragment)` | `[link](#span-elements)` | [link](#span-elements) |
 | `[link](http://example.com#fragment)` | | [link](http://example.com#fragment) |
 
 ### title
