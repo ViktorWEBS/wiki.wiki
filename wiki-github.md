@@ -102,6 +102,7 @@
 
 ## Приклад
 
+<blockquote>
 <details>
 
 <summary>Tips for collapsed sections</summary>
@@ -117,6 +118,7 @@ You can add an image or a code block, too.
 ```
 
 </details>
+</blockquote>
 </details>
 
 <details><summary><b>Table</b></summary>
