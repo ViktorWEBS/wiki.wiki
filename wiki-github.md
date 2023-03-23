@@ -184,7 +184,8 @@ Strikethrough | ~~text~~
 <tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
 </table>
 
-### `<table><thead><tr><th></th></tr></thead><tr><td></td></tr><tr><th></th></tr></table>`
+### `<thead></thead>`
+`<table><thead><tr><th></th></tr></thead><tr><td></td></tr><tr><th></th></tr></table>`
 > `<thead>` працює лише з тегом `<th>`
 <table><thead>
 <tr><th>hi</th><th>друга комірка</th></tr>
@@ -192,6 +193,12 @@ Strikethrough | ~~text~~
 </thead>
 <tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
 <tr><th>by</th><td>друга комірка в третьому рядку</td></tr>
+</table>
+
+### `<td align="center|left|right"></td>`
+<table>
+<tr><td>По замовчуванню</td><td>Right (з права)</td><td>Center (по центру)</td></tr>
+<tr><td>hi</td><td align="right">hi</td><td align="center">hi</td></tr>
 </table>
 
 </details>
