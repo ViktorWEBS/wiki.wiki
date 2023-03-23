@@ -12,9 +12,13 @@
 * \### - Заголовок h3 (три решітки з пробілом)
 * \<!-- --> Comments <!-- This content will not appear in the rendered Markdown -->
 
+<blockquote>
 
->Можна не екранувати, а огорнути в тег `<p></p>`
+Можна не екранувати, а огорнути в тег `<p></p>`
 <p>---</p>
+</blockquote>
+
+> Після тегів треба ставити пустий рядок за допомогою **Enter** і тоді писати wiki розміткою, теги можна ставити один біля одного.
 
 <details>
 <summary><b>List</b></summary>
@@ -64,7 +68,13 @@
 </td></tr></table>
 
 ### 2. за допомогою тега `<blockquote></blockquote>`
-<blockquote>Блочна цитата</blockquote>
+<blockquote>Блочна цитата<br>
+може бути на декілька рядків
+<details><summary>Collapsed section</summary>
+Можна таким чином добавити Hider)))<br>
+Так класно можна щось позначати в цитаті.
+</details>
+</blockquote>
 </details>
 
 # Span Elements
@@ -156,17 +166,36 @@ Strikethrough | ~~text~~
 
 </details>
 <details><summary><b>Highlighting code blocks</b></summary>
+<table>
+<tr>
+<td><pre>
+```javascript
+КОД
+```
+</pre></td>
+<td>
 
 ```javascript
 function test() {
   console.log("notice the blank line before this function?");
 }
 ```
+</td>
+</tr>
+<tr>
+<td><pre>
+```ruby
+КОД
+```
+</pre></td>
+<td>
 
 ```ruby
    puts "Hello World"
 ```
-
+</td>
+</tr>
+</table>
 </details>
 <details><summary><b>Images</b></summary>
 
