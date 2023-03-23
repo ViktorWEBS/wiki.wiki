@@ -100,9 +100,15 @@
 
 > _Markdown has two types of links: **inline** and **reference**_
 ### inline link
-* `https://ffmpeg.org/` https://ffmpeg.org/
-* `[GitHub](https://github.com/)` [GitHub](https://github.com/)
-* `<a href="https://github.com/">лінк</a>` <a href="https://github.com/">лінк</a>
+
+Код | Приклад
+--- | ---
+`https://ffmpeg.org/` | https://ffmpeg.org/
+`[GitHub](https://github.com/)` | [GitHub](https://github.com/)
+`<a href="https://github.com/">лінк</a>` | <a href="https://github.com/">лінк</a>
+`<a href="https://..."><img src="https://...svg" width="50px"></a>`| <a href="https://github.com"><img src="https://myoctocat.com/assets/images/base-octocat.svg" width="50px"></a>
+
+
 ### reference link
 > reference link - це Title wiki сторінки (ім'я wiki сторінки) - діє лише в одному репозиторії і лише у wiki сторінках, а на головній сторінці в _md файлі_ треба писати повний адрес сторінки **`[Github ffmpeg](https://github.com/ViktorWEBS/wiki/wiki/wiki-github/)`**.
 * `[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Ім'я wiki сторінки (Title)]]`<br>Приклад: `[[Моя назва|wiki github]]` [[Моя назва|wiki github]]<br>
@@ -234,4 +240,4 @@ function test() {
 
 --- 
 
-<a href="https://wedtv.ua">лінк</a>
+<a href="https://wedtv.ua"><img src="https://myoctocat.com/assets/images/base-octocat.svg" width="50px"></a>
