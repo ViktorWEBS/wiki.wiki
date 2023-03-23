@@ -137,9 +137,17 @@
 
 ### reference link
 > reference link - це Title wiki сторінки (ім'я wiki сторінки) - діє лише в одному репозиторії і лише у wiki сторінках, а на головній сторінці в _md файлі_ треба писати повний адрес сторінки **`[Github ffmpeg](https://github.com/ViktorWEBS/wiki/wiki/wiki-github/)`**.
-* `[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Ім'я wiki сторінки (Title)]]`<br>Приклад: `[[Моя назва|wiki github]]` [[Моя назва|wiki github]]<br>
-Або просто назва сторінки, і назва сторінки буде внутрішнім лінком:
-* `[[wiki github]]` [[wiki github]]
+
+`[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Ім'я wiki сторінки (Title)]]`
+**Приклад**
+Код | Результат
+| -- | -- |
+| `[[Моя назва\|wiki github]]` | [[Моя назва\|wiki github]] |
+
+**Або просто назва сторінки, і назва сторінки буде внутрішнім лінком:**
+Код | Результат
+-- | --
+`[[wiki github]]` | [[wiki github]]
 
 </details>
 <details>
