@@ -306,3 +306,11 @@ function test() {
 
 </DIV>
 
+- foo
+  - bar
+    - baz
+      - boo
+
+* вава
+  * авава
+    * вавав
