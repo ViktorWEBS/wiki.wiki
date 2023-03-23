@@ -165,16 +165,44 @@ You can add an image or a code block, too.
 <br>
 <b>Creating a table</b>
 
-### 1. За допомогою `| -- | -- |`
+### 1.1 За допомогою `| -- | -- |`
+
+<pre>
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+</pre>
 
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-### Скорочена версія `-- | --`
+### 1.2 Скорочена версія `-- | --`
+
+<pre>
 Strikethrough | ~~text~~
 -- | --
+</pre>
+
+Strikethrough | ~~text~~
+-- | --
+
+### 1.3 Right | Center
+
+<pre>
+Right | Center
+-: | :-:
+Text | Text
+Text | Text
+</pre>
+
+`-:` | `:-:`
+-: | :-:
+Текст з правої сторони | Текст по центру
+Right | Center
+
 
 ### 2. За допомогою тегів `<table><tr><td></td><th></th></tr></table>`
 <table>
