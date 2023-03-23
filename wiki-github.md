@@ -108,7 +108,23 @@
 `https://ffmpeg.org/` | https://ffmpeg.org/
 `[GitHub](https://github.com/)` | [GitHub](https://github.com/)
 `<a href="https://github.com/">лінк</a>` | <a href="https://github.com/">лінк</a>
-`<a href="https://..."><img src="https://...svg" width="50px"></a>`| <a href="https://github.com"><img src="https://myoctocat.com/assets/images/base-octocat.svg" width="50px"></a>
+`<a href="https://..."><img src="https://...svg" width="50px" title="титр"></a>`| <a href="https://github.com" title="титр"><img src="https://myoctocat.com/assets/images/base-octocat.svg" width="50px"></a>
+
+<table>
+<tr><td>
+<blockquote><pre>
+[лінк з title]: https://github.com
+"title"
+[лінк з title]
+</pre></blockquote>
+</td>
+<td>
+
+[лінк з title]: https://github.com
+"title"
+[лінк з title]
+</td></tr>
+</table>
 
 
 ### reference link
@@ -251,5 +267,3 @@ function test() {
 
 </DIV>
 
-<style>p{color:red;}</style>
-<p><em>foo</em></p>
