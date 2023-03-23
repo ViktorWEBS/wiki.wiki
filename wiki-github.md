@@ -217,3 +217,14 @@ function test() {
 код2 | изображение2
 
 </details>
+<details><summary><b>ТЕГИ</b></summary>
+
+
+Теги | Позначення
+--- | ---
+`<code></code>` | строчний тег коду
+`<pre></pre>` | блочний тег для коду
+`<blockquote></blockquote>` | блочна цитата
+`<em></em>` | цитата курсивом
+
+</details>
