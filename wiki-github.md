@@ -13,7 +13,7 @@
 * \## - Заголовок h2 (дві решітки з пробілом)
 * \### - Заголовок h3 (три решітки з пробілом)
 * \<!-- --> Comments <!-- This content will not appear in the rendered Markdown -->
-* --- горизонтальна лінія
+* --- або *** горизонтальна лінія
 
 ---
 
@@ -239,7 +239,3 @@ function test() {
 `<em></em>` | цитата курсивом
 
 </details>
-
---- 
-
-<a href="https://wedtv.ua"><img src="https://myoctocat.com/assets/images/base-octocat.svg" width="50px"></a>
