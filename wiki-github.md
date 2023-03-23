@@ -11,6 +11,9 @@
 * \## - Заголовок h2 (дві решітки з пробілом)
 * \### - Заголовок h3 (три решітки з пробілом)
 * \<!-- --> Comments <!-- This content will not appear in the rendered Markdown -->
+* --- горизонтальна лінія
+
+---
 
 <blockquote>
 
