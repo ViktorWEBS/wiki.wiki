@@ -239,6 +239,8 @@ function test() {
 `<em></em>` | цитата курсивом
 `<hr>` | лінія
 `<br>` | новий рядок
+`<del></del>` | <del>перекреслений старий текст</del>
+`<!-- Коментар -->` | <!-- Коментар --> *Коментар*
 
 </details>
 
@@ -248,3 +250,6 @@ function test() {
 *Markdown*
 
 </DIV>
+
+<style>p{color:red;}</style>
+<p><em>foo</em></p>
