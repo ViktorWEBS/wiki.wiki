@@ -344,11 +344,10 @@ function test() {
 <details><summary><b>emoji</b></summary>
 
 `:EMOJICODE:`
-`:+1:` | :+1:
--- | --
-`:shipit:` | :shipit:
-код | изображение
-код2 | изображение2
+`:+1:` | :+1: | 
+-- | -- | 
+`:shipit:` | :shipit: | 
+`:joy:` | :joy: | Смішно
 
 </details>
 <details><summary><b>ТЕГИ</b></summary>
