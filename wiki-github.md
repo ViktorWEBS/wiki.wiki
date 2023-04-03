@@ -2,7 +2,7 @@
 
 > Ця розмітка називається **Markdown** створив її UI-дизайнер Джон Грубер (John Gruber) у 2004 році. Він захотів швидко та зручно форматувати текст і придумав цю розмітку для форматування тексту.
 
-# Редагування:
+# Span Elements:
 
 * \*\* **текст** \*\* - **жирний текст (Bold)**
 * \* **текст** \* або **\_ текст \_** або тег `<em></em>` _курсивний текст (italics)_
@@ -33,6 +33,112 @@
 
 ---
 
+<details><summary><b><em>Цитата курсивом</em></b></summary>
+
+# Цитата курсивом
+**за допомогою тегу `<em></em>` або `_нижнього підкреслення_`**
+| \<em>bar bar текст\</em> | <em>bar bar текст</em>|
+| --- | ---|
+|\_текст\_|_Рядкові елементи, тобто елементи в рядку_|
+
+</details>
+<details><summary><b>Links</b></summary>
+<br>
+
+> _Markdown has two types of links: **inline** and **reference**_
+### inline link
+
+Код | Приклад
+--- | ---
+`https://ffmpeg.org/` | https://ffmpeg.org/
+`[GitHub](https://github.com/)` | [GitHub](https://github.com/)
+`<a href="https://github.com/">лінк</a>` | <a href="https://github.com/">лінк</a>
+`<a href="https://..."><img src="https://...svg" width="50px" title="титр"></a>`| <a href="https://github.com" title="титр"><img src="https://myoctocat.com/assets/images/base-octocat.svg" width="50px"></a>
+
+### fragment
+
+| Код | Приклад | |
+| -- | -- | -- |
+| `[Якір](#fragment)` | `[Якір](#span-elements)` | [Якір](#span-elements) |
+| `[link](http://example.com#fragment)` | | [link](http://example.com#fragment) |
+
+### title
+<table>
+<tr><td>
+
+```
+[лінк з title]: https://github.com
+"title"
+[лінк з title]
+```
+</td>
+<td>
+
+[лінк з title]: https://github.com
+"title"
+[лінк з title]
+</td></tr>
+</table>
+
+### reference link
+> reference link - це Title wiki сторінки (ім'я wiki сторінки) - діє лише в одному репозиторії і лише у wiki сторінках, а на головній сторінці в _md файлі_ треба писати повний адрес сторінки **`[Github ffmpeg](https://github.com/ViktorWEBS/wiki/wiki/wiki-github/)`**.
+
+`[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Ім'я wiki сторінки (Title)]]`
+
+**Приклад**
+Код | Результат
+| -- | -- |
+| `[[Моя назва\|wiki github]]` | [[Моя назва\|wiki github]] |
+
+**Або просто назва сторінки, і назва сторінки буде внутрішнім лінком:**
+Код | Результат
+-- | --
+`[[wiki github]]` | [[wiki github]]
+
+</details>
+<details><summary><b>emoji</b></summary>
+
+`:EMOJICODE:`
+`:+1:` | :+1: | Ok
+-- | -- | --
+`:shipit:` | :shipit: | 
+`:joy:` | :joy: | Смішно
+`:tada:` | :tada: |
+
+</details>
+<details><summary><b>Backslash escapes (Екранування)</b></summary>
+<br>
+
+### Ігнорування розмітки Markdown
+<pre>\!\"\#\$\%\&\'\(\)\*\+\,\-\.\/\:\;\<\=\>\?\@\[\\\]\^\_\`\{\|\}\~ </pre>
+<pre> !&quot;#$%&amp;'()*+,-./:;&lt;=&gt;?@[\]^_`{|}~ </pre>
+</details>
+
+
+
+
+
+# Block Elements
+
+<details><summary><b>blockquote</b></summary>
+
+# blockquote (блочна цитата)
+### 1. за допомогою `>`
+<table><tr><td>> Текст</td><td>
+
+> Блочна цитата
+
+</td></tr></table>
+
+### 2. за допомогою тега `<blockquote></blockquote>`
+<blockquote>Блочна цитата<br>
+може бути на декілька рядків
+<details><summary>Collapsed section</summary>
+Можна таким чином добавити Hider)))<br>
+Так класно можна щось позначати в цитаті.
+</details>
+</blockquote>
+</details>
 <details>
 <summary><b>List (Список)</b></summary>
 <br>
@@ -161,94 +267,7 @@ A footnote can also have multiple lines[^2].
 
 </tr></table>
 </details>
-<details><summary><b>blockquote</b></summary>
 
-# blockquote (блочна цитата)
-### 1. за допомогою `>`
-<table><tr><td>> Текст</td><td>
-
-> Блочна цитата
-
-</td></tr></table>
-
-### 2. за допомогою тега `<blockquote></blockquote>`
-<blockquote>Блочна цитата<br>
-може бути на декілька рядків
-<details><summary>Collapsed section</summary>
-Можна таким чином добавити Hider)))<br>
-Так класно можна щось позначати в цитаті.
-</details>
-</blockquote>
-</details>
-
-# Span Elements
-
-<details>
-<summary><b><em>Цитата курсивом</em></b></summary>
-
-# Цитата курсивом
-**за допомогою тегу `<em></em>` або `_нижнього підкреслення_`**
-| \<em>bar bar текст\</em> | <em>bar bar текст</em>|
-| --- | ---|
-|\_текст\_|_Рядкові елементи, тобто елементи в рядку_|
-
-</details>
-<details>
-<summary><b>Links</b></summary>
-<br>
-
-> _Markdown has two types of links: **inline** and **reference**_
-### inline link
-
-Код | Приклад
---- | ---
-`https://ffmpeg.org/` | https://ffmpeg.org/
-`[GitHub](https://github.com/)` | [GitHub](https://github.com/)
-`<a href="https://github.com/">лінк</a>` | <a href="https://github.com/">лінк</a>
-`<a href="https://..."><img src="https://...svg" width="50px" title="титр"></a>`| <a href="https://github.com" title="титр"><img src="https://myoctocat.com/assets/images/base-octocat.svg" width="50px"></a>
-
-### fragment
-
-| Код | Приклад | |
-| -- | -- | -- |
-| `[Якір](#fragment)` | `[Якір](#span-elements)` | [Якір](#span-elements) |
-| `[link](http://example.com#fragment)` | | [link](http://example.com#fragment) |
-
-### title
-<table>
-<tr><td>
-
-```
-[лінк з title]: https://github.com
-"title"
-[лінк з title]
-```
-</td>
-<td>
-
-[лінк з title]: https://github.com
-"title"
-[лінк з title]
-</td></tr>
-</table>
-
-
-### reference link
-> reference link - це Title wiki сторінки (ім'я wiki сторінки) - діє лише в одному репозиторії і лише у wiki сторінках, а на головній сторінці в _md файлі_ треба писати повний адрес сторінки **`[Github ffmpeg](https://github.com/ViktorWEBS/wiki/wiki/wiki-github/)`**.
-
-`[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Ім'я wiki сторінки (Title)]]`
-
-**Приклад**
-Код | Результат
-| -- | -- |
-| `[[Моя назва\|wiki github]]` | [[Моя назва\|wiki github]] |
-
-**Або просто назва сторінки, і назва сторінки буде внутрішнім лінком:**
-Код | Результат
--- | --
-`[[wiki github]]` | [[wiki github]]
-
-</details>
 <details>
 <summary><b>Collapsed section</b></summary>
 <br>
@@ -385,16 +404,6 @@ function test() {
 ![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://myoctocat.com/assets/images/base-octocat.svg)
 
 </details>
-<details><summary><b>emoji</b></summary>
-
-`:EMOJICODE:`
-`:+1:` | :+1: | Ok
--- | -- | --
-`:shipit:` | :shipit: | 
-`:joy:` | :joy: | Смішно
-`:tada:` | :tada: |
-
-</details>
 <details><summary><b>ТЕГИ</b></summary>
 
 * Після тега треба ставити пустий рядок за допомогою **Enter** і тоді писати wiki розмітку
@@ -429,13 +438,6 @@ function test() {
 * **Конвертери:** [Pandoc](https://pandoc.org/), [MultiMarkdown](https://multimarkdown.com/), [CommonMark](https://commonmark.org/).
 * **Платформи:** [GitHub](https://github.com/), [GitLab](https://about.gitlab.com/), [Bitbucket](https://bitbucket.org/product).
 * **Системи керування контентом:** [WordPress](https://wordpress.com/), [Ghost](https://ghost.org/), [Drupal](https://www.drupal.org/).
-</details>
-<details><summary><b>Backslash escapes (Екранування)</b></summary>
-<br>
-
-### Ігнорування розмітки Markdown
-<pre>\!\"\#\$\%\&\'\(\)\*\+\,\-\.\/\:\;\<\=\>\?\@\[\\\]\^\_\`\{\|\}\~ </pre>
-<pre> !&quot;#$%&amp;'()*+,-./:;&lt;=&gt;?@[\]^_`{|}~ </pre>
 </details>
 <details><summary><b>Математичні вирази</b></summary>
 
