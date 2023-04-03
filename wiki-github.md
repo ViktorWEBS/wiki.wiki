@@ -359,6 +359,7 @@ function test() {
 -- | -- | --
 `:shipit:` | :shipit: | 
 `:joy:` | :joy: | Смішно
+`:tada:` | :tada: |
 
 </details>
 <details><summary><b>ТЕГИ</b></summary>
