@@ -371,7 +371,7 @@ function test() {
 </details>
 <details><summary><b>Виноска</b></summary>
 
-*ЩОСЬ НЕ ПРАЦЮЄ
+* **ЩОСЬ НЕ ПРАЦЮЄ**
 * Виноски пишуться в квадратних дужках у вигляді числа, перед яким ставиться символ «кришка»(^)
 * У списку виносок після позначення виноски ставиться двокрапка:
 <table><tr><td>
@@ -381,9 +381,10 @@ function test() {
 </pre>
 </td>
 <td>
-Тут буде виноска. [^1]
-<br>
-: Це виноска.[^1]
+
+Тут буде виноска.[^1]
+
+[^1]: Це виноска.
 </td>
 </pre>
 
@@ -406,7 +407,6 @@ function test() {
 * **Платформи:** [GitHub](https://github.com/), [GitLab](https://about.gitlab.com/), [Bitbucket](https://bitbucket.org/product).
 * **Системи керування контентом:** [WordPress](https://wordpress.com/), [Ghost](https://ghost.org/), [Drupal](https://www.drupal.org/).
 </details>
-
 
 
 ## Backslash escapes
