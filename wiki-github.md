@@ -88,8 +88,32 @@
 </td>
 </tr></table>
 </details>
+<details><summary><b>Список відступів<b></summary>
+<table><tr><td>
+<pre>
+- foo
+  - bar
+    - baz
+      - boo
+</pre>
+<pre>
+* вава
+  * авава
+    * вавав
+      * вавав
+</pre></td><td>
 
+- foo
+  - bar
+    - baz
+      - boo
 
+* вава
+  * авава
+    * вавав
+      * вавав
+</td>
+</tr></table></details>
 <details>
 <summary><b>blockquote</b></summary>
 
@@ -370,15 +394,6 @@ function test() {
 *Markdown*
 
 </DIV>
-
-- foo
-  - bar
-    - baz
-      - boo
-
-* вава
-  * авава
-    * вавав
 
 
 
