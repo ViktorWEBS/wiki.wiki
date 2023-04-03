@@ -380,22 +380,21 @@ function test() {
 `<!-- Коментар -->` | <!-- Коментар --> *Коментар*
 
 </details>
-<details><summary><b>Виноска</b></summary>
+<details><summary><b>Виноски</b></summary>
 
-* **ЩОСЬ НЕ ПРАЦЮЄ**
+* **Виноски на вікі-сайтах не НЕ ПРАЦЮЮТЬ**
 * Виноски пишуться в квадратних дужках у вигляді числа, перед яким ставиться символ «кришка»(^)
 * У списку виносок після позначення виноски ставиться двокрапка:
 <table><tr><td>
-<pre>Тут буде виноска.[^1]
+<pre>
+Here is a simple footnote[^1].
 
-[^1]: Це виноска.
+A footnote can also have multiple lines[^2].
+
+[^1]: My reference.
+[^2]: To add line breaks within a footnote, prefix new lines with 2 spaces.
+  This is a second line.
 </pre>
-</td>
-<td>
-
-Тут буде виноска.[^1]
-
-*[^1]: Це виноска.
 </td>
 </pre>
 
@@ -425,13 +424,6 @@ function test() {
  
 <code> !&quot;#$%&amp;'()*+,-./:;&lt;=&gt;?@[\]^_`{|}~ </code>
 
-
-Тут буде виноска. [^1]
-
-- [^1]: Це виноска.
-
-#739
-#740
 
 ***abc
   _abc
