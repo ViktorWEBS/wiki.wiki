@@ -417,20 +417,16 @@ A footnote can also have multiple lines[^2].
 * **Платформи:** [GitHub](https://github.com/), [GitLab](https://about.gitlab.com/), [Bitbucket](https://bitbucket.org/product).
 * **Системи керування контентом:** [WordPress](https://wordpress.com/), [Ghost](https://ghost.org/), [Drupal](https://www.drupal.org/).
 </details>
+<details><summary><b>Backslash escapes (Екранування)</b></summary>
+<br>
 
+### Ігнорування розмітки Markdown
+<pre>\!\"\#\$\%\&\'\(\)\*\+\,\-\.\/\:\;\<\=\>\?\@\[\\\]\^\_\`\{\|\}\~ </pre>
+<pre> !&quot;#$%&amp;'()*+,-./:;&lt;=&gt;?@[\]^_`{|}~ </pre>
+</details>
+<details><summary><b>Математичні вирази</b></summary>
+<pre>This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$</pre>
 
-## Backslash escapes
-<code> \!\"\#\$\%\&\'\(\)\*\+\,\-\.\/\:\;\<\=\>\?\@\[\\\]\^\_\`\{\|\}\~ </code>
- 
-<code> !&quot;#$%&amp;'()*+,-./:;&lt;=&gt;?@[\]^_`{|}~ </code>
+> This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
 
-
-***abc
-  _abc
-**"abc"
- _"abc"
-
- abc***
- abc_
-"abc"**
-"abc"_
+</details>
