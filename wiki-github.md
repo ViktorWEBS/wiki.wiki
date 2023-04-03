@@ -122,7 +122,10 @@
     * чотири пробіли
       * шість пробілів
 </td>
-</tr></table></details>
+</tr></table>
+
+![Зображенн](https://docs.github.com/assets/cb-24122/mw-1000/images/help/writing/nested-list-alignment.webp)
+</details>
 <details>
 <summary><b>blockquote</b></summary>
 
@@ -421,9 +424,9 @@ function test() {
 <code> !&quot;#$%&amp;'()*+,-./:;&lt;=&gt;?@[\]^_`{|}~ </code>
 
 
-Тут буде виноска.[^1]
+Тут буде виноска. [^1]
 
-- [x] Це виноска.
+- [^1]: Це виноска.
 
 
 
