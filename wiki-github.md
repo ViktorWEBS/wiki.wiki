@@ -438,9 +438,9 @@ function test() {
 <pre> !&quot;#$%&amp;'()*+,-./:;&lt;=&gt;?@[\]^_`{|}~ </pre>
 </details>
 <details><summary><b>Математичні вирази</b></summary>
-<pre>This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$</pre>
 
 ## Inline
+> <pre>This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$</pre>
 > This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
 
 * **[Github](https://docs.github.com/ru/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)**
