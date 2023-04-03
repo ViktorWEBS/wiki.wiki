@@ -127,8 +127,27 @@
 ![Приклад з нумерованим списком](https://docs.github.com/assets/cb-24122/mw-1000/images/help/writing/nested-list-alignment.webp)
 ![Приклда з нумерованим списком](https://docs.github.com/assets/cb-26191/mw-1000/images/help/writing/nested-list-example-1.webp)
 </details>
-<details>
-<summary><b>blockquote</b></summary>
+<details><summary><b>Виноски</b></summary>
+
+* **Виноски на вікі-сайтах не НЕ ПРАЦЮЮТЬ**
+* Виноски пишуться в квадратних дужках у вигляді числа, перед яким ставиться символ «кришка»(^)
+* У списку виносок після позначення виноски ставиться двокрапка:
+<table><tr><td>
+<pre>
+Here is a simple footnote[^1].
+
+A footnote can also have multiple lines[^2].
+
+[^1]: My reference.
+[^2]: To add line breaks within a footnote, prefix new lines with 2 spaces.
+  This is a second line.
+</pre>
+</td>
+</pre>
+
+</tr></table>
+</details>
+<details><summary><b>blockquote</b></summary>
 
 # blockquote (блочна цитата)
 ### 1. за допомогою `>`
@@ -380,26 +399,6 @@ function test() {
 `<!-- Коментар -->` | <!-- Коментар --> *Коментар*
 
 </details>
-<details><summary><b>Виноски</b></summary>
-
-* **Виноски на вікі-сайтах не НЕ ПРАЦЮЮТЬ**
-* Виноски пишуться в квадратних дужках у вигляді числа, перед яким ставиться символ «кришка»(^)
-* У списку виносок після позначення виноски ставиться двокрапка:
-<table><tr><td>
-<pre>
-Here is a simple footnote[^1].
-
-A footnote can also have multiple lines[^2].
-
-[^1]: My reference.
-[^2]: To add line breaks within a footnote, prefix new lines with 2 spaces.
-  This is a second line.
-</pre>
-</td>
-</pre>
-
-</tr></table>
-</details>
 <details><summary><b>DIV</b></summary>
 
 <DIV CLASS="foo">
@@ -429,4 +428,6 @@ A footnote can also have multiple lines[^2].
 
 > This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
 
+* **[Github](https://docs.github.com/ru/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)**
 </details>
+<details>
