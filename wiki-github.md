@@ -197,7 +197,7 @@ A footnote can also have multiple lines[^2].
 
 | Код | Приклад | |
 | -- | -- | -- |
-| `[link](#fragment)` | `[link](#span-elements)` | [link](#span-elements) |
+| `[Мітка](#fragment)` | `[Мітка](#span-elements)` | [Мітка](#span-elements) |
 | `[link](http://example.com#fragment)` | | [link](http://example.com#fragment) |
 
 ### title
@@ -430,4 +430,3 @@ function test() {
 
 * **[Github](https://docs.github.com/ru/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)**
 </details>
-<details>
