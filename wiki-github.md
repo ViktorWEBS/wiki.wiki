@@ -443,6 +443,3 @@ function test() {
 
 * **[Github](https://docs.github.com/ru/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)**
 </details>
-
-* [ ]dfdf
-* [x] dfdf
