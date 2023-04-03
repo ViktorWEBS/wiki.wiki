@@ -445,6 +445,7 @@ function test() {
 * **[Github](https://docs.github.com/ru/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)**
 
 <table>
-<tr><td>`$5^2$`</td><td>$5^2$</td></tr>
+<tr><td><code>$5^2$</code></td><td>$5^2$</td></tr>
+<tr><td><code>\sqrt{3x-1+5}</code></td><td>$\sqrt{3x-1+5}$</td></tr>
 </table>
 </details>
