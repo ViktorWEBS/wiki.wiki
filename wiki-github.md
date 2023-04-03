@@ -440,12 +440,19 @@ function test() {
 <details><summary><b>Математичні вирази</b></summary>
 <pre>This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$</pre>
 
+## Inline
 > This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
 
 * **[Github](https://docs.github.com/ru/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)**
 
 <table>
 <tr><td><code>$5^2$</code></td><td>$5^2$</td></tr>
-<tr><td><code>\sqrt{3x-1+5}</code></td><td>$\sqrt{3x-1+5}$</td></tr>
+<tr><td><code>$\sqrt{3x-1+5}$</code></td><td>$\sqrt{3x-1+5}$</td></tr>
+<tr><td><code>$\left( \right)$</code></td><td>$\left( \right)$</td></tr>
 </table>
+
+## Block
+
+>Чтобы добавить математическое выражение в виде блока, запустите новую строку и разделите выражение двумя символами доллара **$$**.
+
 </details>
