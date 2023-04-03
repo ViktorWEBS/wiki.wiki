@@ -16,6 +16,7 @@
 * \### - Заголовок h3 (три решітки з пробілом)
 * \<!-- --> Comments <!-- This content will not appear in the rendered Markdown -->
 * --- або *** або `<hr>` горизонтальна лінія
+* X^2^
 
 ---
 
@@ -388,13 +389,23 @@ function test() {
 
 </tr></table>
 </details>
-
+<details><summary><b>DIV</b></summary>
 
 <DIV CLASS="foo">
 
 *Markdown*
 
 </DIV>
+</details>
+<details><summary><b>Використання</b></summary>
+<br>
+
+* **Текстові редактори:** [Sublime Text](https://www.sublimetext.com/), [Visual Studio Code](https://code.visualstudio.com/), [Atom](https://github.com/atom/atom/releases/tag/v1.60.0), [Notepad++](https://notepad-plus-plus.org/), [Vim](https://www.vim.org/), [Emacs](https://www.gnu.org/software/emacs/).
+* **Онлайн-редактори:** [StackEdit](https://stackedit.io/), [Dillinger](https://dillinger.io/), [Typora](https://typora.io/), [MarkdownPad](http://markdownpad.com/), [Remarkable](https://remarkableapp.github.io/).
+* **Конвертери:** [Pandoc](https://pandoc.org/), [MultiMarkdown](https://multimarkdown.com/), [CommonMark](https://commonmark.org/).
+* **Платформи:** [GitHub](https://github.com/), [GitLab](https://about.gitlab.com/), [Bitbucket](https://bitbucket.org/product).
+* **Системи керування контентом:** [WordPress](https://wordpress.com/), [Ghost](https://ghost.org/), [Drupal](https://www.drupal.org/).
+</details>
 
 
 
