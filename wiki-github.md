@@ -124,7 +124,8 @@
 </td>
 </tr></table>
 
-![Зображенн](https://docs.github.com/assets/cb-24122/mw-1000/images/help/writing/nested-list-alignment.webp)
+![Приклад з нумерованим списком](https://docs.github.com/assets/cb-24122/mw-1000/images/help/writing/nested-list-alignment.webp)
+![Приклда з нумерованим списком](https://docs.github.com/assets/cb-26191/mw-1000/images/help/writing/nested-list-example-1.webp)
 </details>
 <details>
 <summary><b>blockquote</b></summary>
