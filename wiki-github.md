@@ -16,7 +16,8 @@
 * \### - Заголовок h3 (три решітки з пробілом)
 * \<!-- --> Comments <!-- This content will not appear in the rendered Markdown -->
 * --- або *** або `<hr>` горизонтальна лінія
-* X^2^
+* `<sup></sup>` текст написаний <sup>вверху</sup>
+* `<sub></sub>` текст написаний <sub>внизу</sub>
 
 ---
 
@@ -442,4 +443,8 @@ function test() {
 > This sentence uses `$` delimiters to show math inline:  $\sqrt{3x-1}+(1+x)^2$
 
 * **[Github](https://docs.github.com/ru/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)**
+
+<table>
+<tr><td>`$5^2$`</td><td>$5^2$</td></tr>
+</table>
 </details>
