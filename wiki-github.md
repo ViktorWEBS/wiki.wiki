@@ -197,7 +197,7 @@ A footnote can also have multiple lines[^2].
 
 | Код | Приклад | |
 | -- | -- | -- |
-| `[Мітка](#fragment)` | `[Мітка](#span-elements)` | [Мітка](#span-elements) |
+| `[Якір](#fragment)` | `[Якір](#span-elements)` | [Якір](#span-elements) |
 | `[link](http://example.com#fragment)` | | [link](http://example.com#fragment) |
 
 ### title
