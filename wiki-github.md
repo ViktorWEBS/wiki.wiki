@@ -34,6 +34,7 @@
 
 <details>
 <summary><b>List (Список)</b></summary>
+<br>
 
 > Після - або * обов'язково ставити пробіл тоді буде  працювати список
 ## Unordered list
@@ -75,9 +76,19 @@
 
 </details>
 <details><summary><b>Список завдань [x]  [ ] </b></summary>
+<br>
+
+<blockquote>
+
+1. Після - або * обов'язково ставити пробіл тоді буде  працювати список
+2. В квадратних скобках обов'язково ставити пробіл або x.
+3. Після квадратний скобок обов'язково ставити пробіл.
+</blockquote>
 <table><tr><td><pre>
 - [x] bar
 - [ ] foo
+* [x] bar
+* [ ] foo
 </pre><pre>
 - [x] foo
   - [ ] bar
@@ -88,6 +99,8 @@
 
 - [x] bar
 - [ ] foo
+* [x] bar
+* [ ] foo
 <br>
 
 - [x] foo
@@ -430,3 +443,6 @@ function test() {
 
 * **[Github](https://docs.github.com/ru/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions)**
 </details>
+
+* [ ]dfdf
+* [x] dfdf
