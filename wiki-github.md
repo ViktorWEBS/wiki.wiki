@@ -345,8 +345,8 @@ function test() {
 <details><summary><b>emoji</b></summary>
 
 `:EMOJICODE:`
-`:+1:` | :+1: | 
--- | -- | 
+`:+1:` | :+1: | Ok
+-- | -- | --
 `:shipit:` | :shipit: | 
 `:joy:` | :joy: | Смішно
 
