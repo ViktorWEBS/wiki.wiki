@@ -430,7 +430,7 @@ function test() {
 
 </DIV>
 </details>
-<details><summary><b>Використання</b></summary>
+<details><summary><b>Де використовується Markdown</b></summary>
 <br>
 
 * **Текстові редактори:** [Sublime Text](https://www.sublimetext.com/), [Visual Studio Code](https://code.visualstudio.com/), [Atom](https://github.com/atom/atom/releases/tag/v1.60.0), [Notepad++](https://notepad-plus-plus.org/), [Vim](https://www.vim.org/), [Emacs](https://www.gnu.org/software/emacs/).
