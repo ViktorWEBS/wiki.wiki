@@ -1,5 +1,7 @@
 **[HOME](https://github.com/ViktorWEBS/wiki/wiki)**
 
+> Ця розмітка називається **Markdown**
+
 # Редагування:
 
 * \*\* **текст** \*\* - **жирний текст (Bold)**
