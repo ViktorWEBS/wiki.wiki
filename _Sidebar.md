@@ -1,3 +1,3 @@
 # MENU
-* [[wiki github]]
+* [[Wiki github]]
 * [[Wiki-Youtube]]
