@@ -272,7 +272,7 @@ A footnote can also have multiple lines[^2].
 <summary><b>Collapsed section</b></summary>
 <br>
 
->Робиться за допомогою тегів `<details><summary></summary> текст <details>`
+>Робиться за допомогою тегів `<details><summary><b>Заголовок</b></summary> текст <details>`
 
 ## Приклад
 
