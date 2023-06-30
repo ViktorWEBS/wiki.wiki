@@ -46,7 +46,8 @@
 <br>
 
 > _Markdown has two types of links: **inline** and **reference**_
-### inline link
+
+<details><summary><em>Inline link</em></summary>
 
 Код | Приклад
 --- | ---
@@ -79,8 +80,8 @@
 [лінк з title]
 </td></tr>
 </table>
-
-### reference link
+</details>
+<details><summary><em>Reference link</em></summary>
 > reference link - це Title wiki сторінки (ім'я wiki сторінки) - діє лише в одному репозиторії і лише у wiki сторінках, а на головній сторінці в _md файлі_ треба писати повний адрес сторінки **`[Github ffmpeg](https://github.com/ViktorWEBS/wiki/wiki/wiki-github/)`**.
 
 `[[my internal link|internal-ref]]` >>> `[[Моя назва внутрішного лінку|Ім'я wiki сторінки (Title)]]`
@@ -95,6 +96,15 @@
 -- | --
 `[[wiki github]]` | [[wiki github]]
 
+
+###<b>Ньюанс по написанню reference link</b>
+пробіл і тире однаково працюють, і великі та маленькі літери не має значення:
+<table>
+<tr><th>Код</th><th>Результат</th></tr>
+<tr><td><code>[[Wiki Youtube|Wiki-Youtube]]</code></td><td>[[Wiki Youtube|Wiki-Youtube]]</td></tr>
+<tr><td><code>[[Wiki Youtube]]</code></td><td>[[Wiki Youtube]]</td></tr>
+</table>
+</details>
 </details>
 <details><summary><b>emoji</b></summary>
 
@@ -466,5 +476,3 @@ function test() {
 \sqrt{3}
 ```
 </pre>
-
-</details>
