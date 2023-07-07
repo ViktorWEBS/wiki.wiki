@@ -9,6 +9,8 @@
 
 # Псевдонім
 
+**youtube.com/@youtubecreators**
+
 [support.google.com](https://support.google.com/youtube/answer/11585688)
 * Содержит от 3 до 30 символов.
 * Состоит из букв и цифр (A–Z, a–z, 0–9).
