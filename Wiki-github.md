@@ -110,7 +110,7 @@
 **Приклад:**
 <table>
 <tr><th>Код</th><th>Результат</th></tr>
-<tr><td><code>[[Моя назва|https://github.com/ViktorWEBS/JavaScript/wiki/_Sidebar-Menu/]]</code></td><td>'[[Моя назва|https://github.com/ViktorWEBS/JavaScript/wiki/_Sidebar-Menu/]]'</td></tr>
+<tr><td><code>[[Моя назва|https://github.com/ViktorWEBS/JavaScript/wiki/_Sidebar-Menu/]]</code></td><td>[[Моя назва|https://github.com/ViktorWEBS/JavaScript/wiki/_Sidebar-Menu/]]</td></tr>
 </table>
 </details>
 </details>
