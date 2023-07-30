@@ -106,12 +106,12 @@
 <tr><td><code>[[Wiki Youtube]]</code></td><td>[[Wiki Youtube]]</td></tr>
 </table>
 
-**_Sidebar**-силка ссилається на Sidebar. Щоб на Sidebar ссилатися у інших wiki сторінках необхідно перейменувати **_Sidebar** з пробілом або без пробілу, наприклад **_Sidebar menu** або **_Sidebarmenu** (головне без мінуса, тому що мінус буде пробілом - це буде інша силка, тобто так не потрібно робити назву сайдбару: **_Sidebar-menu**), наприклад ми перейменували **_Sidebar** у **_Sidebar menu**, і у реферальній силці тепер ссилатися потрібно через `https`, та ставити мінус замість пробіла, тобто пробілом у назві <i>_Sidebar</i> це мінус у силці `https`.
+**_Sidebar**-силка ссилається на Sidebar. Щоб на Sidebar ссилатися у інших wiki сторінках необхідно перейменувати **_Sidebar** з пробілом або без пробілу, наприклад **_Sidebar menu** або **_Sidebarmenu** (головне без мінуса, тому що мінус буде пробілом - це буде інша силка, тобто так не потрібно робити назву сайдбару: **_Sidebar-menu**), наприклад ми перейменували **_Sidebar** у **_Sidebar menu**, і у реферальній силці тепер ссилатися потрібно через `https`, та ставити мінус замість пробіла, тобто пробілом у назві <i>_Sidebar</i> це мінус у силці `https`. Така силка регістронезалежна, тобто *_Sidebar Menu* і *_Sidebar menu* однакові силки.
 
 Наприклад назва wiki сторінки: <b>*_Sidebar Menu*</b>
 <table>
 <tr><th>Код</th><th>Результат</th></tr>
-<tr><td><code>[[Моя назва|https://github.com/ViktorWEBS/JavaScript/wiki/_Sidebar-Menu/]]</code></td><td>[[Моя назва|https://github.com/ViktorWEBS/JavaScript/wiki/_Sidebar-Menu/]]</td></tr>
+<tr><td><code>[[Моя назва|https://github.com/ViktorWEBS/JavaScript/wiki/_Sidebar-Menu/]]</code></td><td>[[Моя назва|https://github.com/ViktorWEBS/JavaScript/wiki/_sidebar-Menu/]]</td></tr>
 </table>
 </details>
 </details>
