@@ -97,12 +97,19 @@
 `[[wiki github]]` | [[wiki github]]
 
 
-###<b>Ньюанс по написанню reference link</b>
+### <b>Ньюанс по написанню reference link</b>
 пробіл і тире однаково працюють, і великі та маленькі літери не має значення:
 <table>
 <tr><th>Код</th><th>Результат</th></tr>
 <tr><td><code>[[Wiki Youtube|Wiki-Youtube]]</code></td><td>[[Wiki Youtube|Wiki-Youtube]]</td></tr>
 <tr><td><code>[[Wiki Youtube]]</code></td><td>[[Wiki Youtube]]</td></tr>
+</table>
+
+### **_Sidebar силка** ссилається на Sidebar, щоб на Sidebar ссилатися необхідно перейменувати з пробілом або без (головне без тире, тому що тире буде пробілом - це буде інша силка),наприклад **_Sidebar menu**, і ссилатися потрібно через https 
+**Приклад:**
+<table>
+<tr><th>Код</th><th>Результат</th></tr>
+<tr><td><code>[[Моя назва|https://github.com/ViktorWEBS/JavaScript/wiki/_Sidebar-Menu/]]</code></td><td>'[[Моя назва|https://github.com/ViktorWEBS/JavaScript/wiki/_Sidebar-Menu/]]'</td></tr>
 </table>
 </details>
 </details>
