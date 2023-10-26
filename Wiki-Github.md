@@ -127,6 +127,10 @@
 `:shipit:` | :shipit: | 
 `:joy:` | :joy: | Смішно
 `:tada:` | :tada: |
+`:smile:` | :smile: |
+`:smiley:` | :smiley: |
+`:cry:` | :cry: |
+`:wink:` | :wink: |
 
 </details>
 <details><summary><b>Backslash escapes (Екранування)</b></summary>
