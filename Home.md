@@ -9,6 +9,7 @@
   * [docs.github.com (ru)](https://docs.github.com/ru/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
   * [docs.github.com](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections)
   * [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
+  * **[hneu.edu.ua](https://content.hneu.edu.ua/s/X---0Di2s)**
 ***
 * **[[Wiki Youtube]]**
 ***
